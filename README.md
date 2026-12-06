@@ -153,11 +153,26 @@ Variables d'environnement (`.env`) :
 ```
 ADMIN_EMAIL=admin@ensiasd.ac.ma
 ADMIN_PASSWORD=admin123
-GEMINI_API_KEY=votre_clé_gemini
-MAIL_USERNAME=votre_email_smtp
+GEMINI_API_KEY=votre_clé_gemini  # OBLIGATOIRE pour les fonctionnalités IA
+MAIL_USERNAME=votre_email_smtp   # Optionnel pour les rappels email
 MAIL_PASSWORD=votre_password_smtp
 JWT_SECRET_KEY=votre_clé_secrète
 ```
+
+### ⚠️ Important : Clé API Gemini
+
+Les fonctionnalités IA (Assistant, Jury CoPilot, Coach oral, Plagiat) nécessitent une clé API Google Gemini.
+
+**Pour obtenir une clé gratuite :**
+1. Allez sur https://makersuite.google.com/app/apikey
+2. Connectez-vous avec votre compte Google
+3. Cliquez "Create API key"
+4. Copiez la clé et ajoutez-la dans `Back-end/.env` :
+   ```
+   GEMINI_API_KEY=AIzaSy...votre_clé_ici
+   ```
+
+**Sans clé Gemini**, l'IA ne fonctionnera pas mais le reste de l'application (planification, gestion, évaluation, délibération) restera opérationnel.
 
 ## 🧪 Tests
 
